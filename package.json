@@ -14,37 +14,37 @@
     "postbuild": "node remove-moz.cjs"
   },
   "dependencies": {
-    "@nomercy-entertainment/nomercy-music-player": "^2.9.1",
-    "@nomercy-entertainment/nomercy-video-player": "^2.9.3",
-    "@vueuse/core": "^12.4.0",
+    "@nomercy-entertainment/nomercy-music-player": "^2.9.2",
+    "@nomercy-entertainment/nomercy-video-player": "^2.11.1",
+    "@vueuse/core": "^12.8.2",
     "tailwind-children": "^0.5.0",
-    "tailwind-merge": "^2.6.0",
-    "vue": "^3.5.13",
+    "tailwind-merge": "^2.6.2",
+    "vue": "^3.5.46",
     "vue-meta": "^2.4.0",
-    "vue-router": "^4.2.0"
+    "vue-router": "^4.6.5"
   },
   "devDependencies": {
-    "@playwright/test": "^1.60",
+    "@playwright/test": "^1.65.1",
     "@tailwindcss/line-clamp": "^0.4.4",
-    "@types/node": "^22.10.5",
+    "@types/node": "^22.20.7",
     "@types/webvtt-parser": "^2.2.0",
-    "@vitejs/plugin-vue": "^5.2.1",
-    "autoprefixer": "^10.4.14",
-    "eslint": "^9.0.0",
-    "eslint-plugin-format": "1.0.1",
-    "eslint-plugin-tailwindcss": "^3.8.3",
-    "postcss": "^8.5.10",
-    "postcss-loader": "^7.3.3",
+    "@vitejs/plugin-vue": "^5.2.4",
+    "autoprefixer": "^10.7.1",
+    "eslint": "^9.39.5",
+    "eslint-plugin-format": "1.5.0",
+    "eslint-plugin-tailwindcss": "^3.18.3",
+    "postcss": "^8.5.34",
+    "postcss-loader": "^7.3.4",
     "postcss-nested": "^7.0.2",
-    "postcss-preset-env": "^9.2.0",
-    "prettier": "^3.3.3",
+    "postcss-preset-env": "^9.6.0",
+    "prettier": "^3.10.1",
     "prettier-eslint": "^16.4.2",
-    "sass": "^1.65.1",
-    "sass-loader": "^13.3.2",
+    "sass": "^1.108.2",
+    "sass-loader": "^13.3.3",
     "tailwind-scrollbar": "^3.1.0",
-    "tailwindcss": "^3.2.7",
-    "vite": "^6.4.2",
-    "vite-plugin-vue-devtools": "^7.6.8"
+    "tailwindcss": "^3.4.19",
+    "vite": "^6.4.6",
+    "vite-plugin-vue-devtools": "^7.7.10"
   },
   "eslintConfig": {
     "extends": [
@@ -52,7 +52,9 @@
     ]
   },
   "resolutions": {
-    "postcss-selector-parser": "^7.1.6"
+    "@typescript-eslint/typescript-estree/minimatch": "^9.0.7",
+    "postcss-selector-parser": "^7.1.6",
+    "tinypool@npm:2.1.0": "2.1.2"
   },
   "overrides": {
     "flatted": "^3.4.2",
