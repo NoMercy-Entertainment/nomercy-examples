@@ -17,8 +17,8 @@ concurrency:
 
 jobs:
   build:
-    timeout-minutes: 7200
-    runs-on: [self-hosted, Linux, X64, beast-unit]
+    timeout-minutes: 20
+    runs-on: ubuntu-latest
     steps:
       - name: Checkout repository
         uses: actions/checkout@v7
@@ -52,9 +52,9 @@ jobs:
           include-hidden-files: true
 
   deploy:
-    timeout-minutes: 7200
+    timeout-minutes: 10
     needs: build
-    runs-on: [self-hosted, Linux, X64, beast-unit]
+    runs-on: ubuntu-latest
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
