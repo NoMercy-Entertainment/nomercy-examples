@@ -14,7 +14,7 @@ function* sources(dir) {
 		if (name === 'node_modules' || name.startsWith('.') || name === 'dist') continue;
 		const path = join(dir, name);
 		if (statSync(path).isDirectory()) yield* sources(path);
-		else if (/\.(html|js|ts|vue|mjs)$/.test(name) && !path.includes(join('public', 'js', 'octopus'))) yield path;
+		else if (/\.(html|js|ts|vue|mjs)$/.test(name) && !path.includes(join('public', 'js', 'libass'))) yield path;
 	}
 }
 

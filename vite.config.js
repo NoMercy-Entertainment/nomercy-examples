@@ -4,6 +4,7 @@ import { defineConfig } from 'vite'
 import vue from '@vitejs/plugin-vue'
 import vueDevTools from 'vite-plugin-vue-devtools'
 
+import { subtitleWorker } from './workers/subtitles/vite-plugin.mjs'
 import { twitchPlaylistRelay } from './workers/twitch-playlist/vite-plugin.mjs'
 
 // Stub out @jofr/capacitor-media-session — only used on native, not web.
@@ -29,6 +30,7 @@ export default defineConfig({
     vue(),
     vueDevTools(),
     twitchPlaylistRelay(),
+    subtitleWorker(),
   ],
   resolve: {
     alias: {

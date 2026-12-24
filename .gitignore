@@ -40,3 +40,6 @@ coverage
 
 
 test-results/
+
+# Copied from the nomercy-libass package by vite.config.js
+public/js/libass/

@@ -1480,38 +1480,42 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@nomercy-entertainment/nomercy-music-player@npm:^2.9.2":
-  version: 2.9.2
-  resolution: "@nomercy-entertainment/nomercy-music-player@npm:2.9.2"
-  dependencies:
-    "@nomercy-entertainment/nomercy-player-core": "npm:2.9.3"
-  checksum: 10c0/4cb72639f2317856fcf230cf7939b786f2a09abe5cf344d984e9e32acf9cfd1ac360856f42e07762d9788379dbeffc054e84f1b83db25cdc36d1c63d8258a3aa
+"@nomercy-entertainment/nomercy-libass@npm:0.18.0":
+  version: 0.18.0
+  resolution: "@nomercy-entertainment/nomercy-libass@npm:0.18.0"
+  checksum: 10c0/5a2e4c0ae5927fb9b56cea5bdf7755eede41c7f52bd53cfd0e154afdce89fee76deea841acb1c854dbde58be38109d7d9568695cb76b2dd33bd3ca58b057d8aa
   languageName: node
   linkType: hard
 
-"@nomercy-entertainment/nomercy-player-core@npm:2.9.3":
-  version: 2.9.3
-  resolution: "@nomercy-entertainment/nomercy-player-core@npm:2.9.3"
+"@nomercy-entertainment/nomercy-music-player@npm:^2.12.7":
+  version: 2.12.7
+  resolution: "@nomercy-entertainment/nomercy-music-player@npm:2.12.7"
+  dependencies:
+    "@nomercy-entertainment/nomercy-player-core": "npm:2.16.0"
+  checksum: 10c0/e5f4ea67c2e042f28f2380ace7a03a0b51872ca3027e768e8e4754cd0f0bd644c399fbad829171e1e93c7834ce151d0b0d77db4a8f52fffaf31bc6e298bd2231
+  languageName: node
+  linkType: hard
+
+"@nomercy-entertainment/nomercy-player-core@npm:2.16.0":
+  version: 2.16.0
+  resolution: "@nomercy-entertainment/nomercy-player-core@npm:2.16.0"
   dependencies:
     hls.js: "npm:^1.7.4"
-  checksum: 10c0/cfcd7a3d49f677dc65e2b56a0f643491ff59cee4b95b9cbfa18a61bb75e198f5a435722e0851b8e000917465cad2b095542d694c5160eb0e80a37b7964a80171
+  checksum: 10c0/84c4322e0f1e30c2e6fb4c6d8ba30e7b4be357915df11dd88943fdc06a290fe1514d658f2b9db35f14dc1f70af3cc015599b1674a850ec88f9a7211dabd46e2c
   languageName: node
   linkType: hard
 
-"@nomercy-entertainment/nomercy-subtitle-octopus@npm:^0.2.0":
-  version: 0.2.4
-  resolution: "@nomercy-entertainment/nomercy-subtitle-octopus@npm:0.2.4"
-  checksum: 10c0/313b2768b1d20f66bfdb484bf46dda8dfdf01ed43ed5616617b1121daac0319680f0f371713e800cbadb57405c4655ce5d3351cc5d16e355fe51452e73d96002
-  languageName: node
-  linkType: hard
-
-"@nomercy-entertainment/nomercy-video-player@npm:^2.11.1":
-  version: 2.11.1
-  resolution: "@nomercy-entertainment/nomercy-video-player@npm:2.11.1"
+"@nomercy-entertainment/nomercy-video-player@npm:^2.15.0":
+  version: 2.15.0
+  resolution: "@nomercy-entertainment/nomercy-video-player@npm:2.15.0"
   dependencies:
-    "@nomercy-entertainment/nomercy-player-core": "npm:2.9.3"
-    "@nomercy-entertainment/nomercy-subtitle-octopus": "npm:^0.2.0"
-  checksum: 10c0/eafc438e65ef039a8caeda105007fca33f10ef677610095db3bd254bff711ef9f6a5e2762cf54f3386061ed111f045451426172a19fdbec44ea1170986c6a44f
+    "@nomercy-entertainment/nomercy-player-core": "npm:2.16.0"
+  peerDependencies:
+    "@nomercy-entertainment/nomercy-libass": 0.18.0
+  peerDependenciesMeta:
+    "@nomercy-entertainment/nomercy-libass":
+      optional: true
+  checksum: 10c0/b5bddbf9fe6bf5d9d7e91490996a5fb124dc01571184ba4ec4a91814baa2647af97e472f766940426d098d3fa8f3ebb502a02bd8343f72a49bbe05d5f1c49900
   languageName: node
   linkType: hard
 
@@ -4048,8 +4052,9 @@ __metadata:
   version: 0.0.0-use.local
   resolution: "nomercy-examples@workspace:."
   dependencies:
-    "@nomercy-entertainment/nomercy-music-player": "npm:^2.9.2"
-    "@nomercy-entertainment/nomercy-video-player": "npm:^2.11.1"
+    "@nomercy-entertainment/nomercy-libass": "npm:0.18.0"
+    "@nomercy-entertainment/nomercy-music-player": "npm:^2.12.7"
+    "@nomercy-entertainment/nomercy-video-player": "npm:^2.15.0"
     "@playwright/test": "npm:^1.65.1"
     "@tailwindcss/line-clamp": "npm:^0.4.4"
     "@types/node": "npm:^26.6.11"

@@ -22,7 +22,7 @@
 
 	<main>
 		<p>
-			Advanced ASS/SSA subtitle rendering using the OctopusPlugin WebAssembly engine.
+			Advanced ASS/SSA subtitle rendering with the AssSubtitlesPlugin and its WebAssembly engine.
 			Custom fonts are loaded from a remote <code>fonts.json</code> manifest — no local files needed.
 		</p>
 
@@ -32,7 +32,7 @@
 			<img src="https://image.tmdb.org/t/p/w185/vH8NqN2LMcmtBv037iHGwcPOgCZ.jpg" alt="Rail Wars!" />
 			<div>
 				<h3>Rail Wars!</h3>
-				<div class="meta">2014 · Anime · OctopusPlugin Demo</div>
+				<div class="meta">2014 · Anime · AssSubtitlesPlugin Demo</div>
 				<div class="desc">
 					The opening sequence features styled Romaji and English lyrics rendered via ASS subtitles
 					with custom positioning, colors, and the "Negotiate Free" font loaded at runtime.
@@ -54,8 +54,8 @@
 		</div>
 
 		<div class="tech-note">
-			<strong>How it works:</strong> The OctopusPlugin uses <code>libass</code> compiled to WebAssembly
-			to render ASS subtitles pixel-perfectly on a canvas overlay. A <code>fonts.json</code> manifest
+			<strong>How it works:</strong> The AssSubtitlesPlugin uses <code>libass</code> compiled to WebAssembly
+			to draw ASS subtitles on a canvas over the video. A <code>fonts.json</code> manifest
 			tells the player which custom fonts to fetch, so styled typographic effects render correctly
 			even without the font installed on the viewer's machine.
 		</div>
@@ -75,6 +75,8 @@
 	<script type="module" src="player.js"></script>
 	<script src="event-stream.js"></script>
 	<script type="module">
+		import { AssSubtitlesPlugin } from 'https://cdn.jsdelivr.net/npm/@nomercy-entertainment/nomercy-video-player@2.15.0/plugins/ass-subtitles/+esm';
+
 		var media = 'https://raw.githubusercontent.com/NoMercy-Entertainment/media/master/Anime';
 		var config = {
 			baseUrl: media,
@@ -104,15 +106,10 @@
 			}],
 		};
 
-		// OctopusPlugin renders the ASS track. It uses the local copy of the subtitle worker;
-		// the plugin's CDN default resolves to an old build.
+		// A browser refuses a worker script from another origin, so this site hosts the worker files.
 		window.player = nmplayer('player')
 			.addPlugin(nmPlugins.DesktopUiPlugin)
-			.addPlugin(nmPlugins.OctopusPlugin, {
-				workerUrl: '/js/octopus/subtitles-octopus-worker.js',
-				legacyWorkerUrl: '/js/octopus/subtitles-octopus-worker-legacy.js',
-				fallbackFont: '/js/octopus/default.ttf',
-			})
+			.addPlugin(AssSubtitlesPlugin, { workerUrl: '/js/libass/renderer.js' })
 			.setup(config);
 
 		function toggleSubs(on) {

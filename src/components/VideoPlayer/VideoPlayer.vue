@@ -4,9 +4,9 @@ import { onMounted, onUnmounted, ref } from "vue";
 import nmplayer, { type NMVideoPlayer } from "@nomercy-entertainment/nomercy-video-player";
 import {
   DesktopUiPlugin,
-  OctopusPlugin,
   SubtitleOverlayPlugin,
 } from "@nomercy-entertainment/nomercy-video-player/plugins";
+import { AssSubtitlesPlugin } from "@nomercy-entertainment/nomercy-video-player/plugins/ass-subtitles";
 
 declare global {
   interface Window {
@@ -39,12 +39,7 @@ onMounted(() => {
 
   instance
     .addPlugin(SubtitleOverlayPlugin)
-    // The local copy of the subtitle worker; the plugin's default points at the fork's own build.
-    .addPlugin(OctopusPlugin, {
-      workerUrl: '/js/octopus/subtitles-octopus-worker.js',
-      legacyWorkerUrl: '/js/octopus/subtitles-octopus-worker-legacy.js',
-      fallbackFont: '/js/octopus/default.ttf',
-    })
+    .addPlugin(AssSubtitlesPlugin)
     .setup({ ...config, language: props.language });
 
   player.value = instance;
