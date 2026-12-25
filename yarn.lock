@@ -1505,9 +1505,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@nomercy-entertainment/nomercy-video-player@npm:^2.15.0":
-  version: 2.15.0
-  resolution: "@nomercy-entertainment/nomercy-video-player@npm:2.15.0"
+"@nomercy-entertainment/nomercy-video-player@npm:^2.16.0":
+  version: 2.16.0
+  resolution: "@nomercy-entertainment/nomercy-video-player@npm:2.16.0"
   dependencies:
     "@nomercy-entertainment/nomercy-player-core": "npm:2.16.0"
   peerDependencies:
@@ -1515,7 +1515,7 @@ __metadata:
   peerDependenciesMeta:
     "@nomercy-entertainment/nomercy-libass":
       optional: true
-  checksum: 10c0/b5bddbf9fe6bf5d9d7e91490996a5fb124dc01571184ba4ec4a91814baa2647af97e472f766940426d098d3fa8f3ebb502a02bd8343f72a49bbe05d5f1c49900
+  checksum: 10c0/981a8e51440701cffcfe2e684b878f329750dc061ecf673b2f9adbec8b733a06b731042200226b664dcaa49868a008fa025e0c1b06ec6ef0a9242bdc14f7f2fe
   languageName: node
   linkType: hard
 
@@ -4054,7 +4054,7 @@ __metadata:
   dependencies:
     "@nomercy-entertainment/nomercy-libass": "npm:0.18.0"
     "@nomercy-entertainment/nomercy-music-player": "npm:^2.12.7"
-    "@nomercy-entertainment/nomercy-video-player": "npm:^2.15.0"
+    "@nomercy-entertainment/nomercy-video-player": "npm:^2.16.0"
     "@playwright/test": "npm:^1.65.1"
     "@tailwindcss/line-clamp": "npm:^0.4.4"
     "@types/node": "npm:^26.6.11"
